@@ -1,6 +1,6 @@
 {
   "name": "saray-plugins",
-  "description": "Personal collection of Claude Code plugins: acceptance criteria and AI-powered i18n.",
+  "description": "Personal collection of Claude Code plugins: acceptance criteria, AI-powered i18n and shared repo standards.",
   "owner": { "name": "Saray Balbuena" },
   "plugins": [
     {
@@ -12,6 +12,11 @@
       "name": "i18n-ai",
       "source": { "source": "github", "repo": "SarayBalbuena/i18n-ai-plugin" },
       "description": "AI-powered extraction of UI text and synchronization of multi-language translations."
+    },
+    {
+      "name": "repo-standards",
+      "source": { "source": "github", "repo": "SarayBalbuena/repo-standards-plugin" },
+      "description": "Shared PR, commit and branch rules, Dependabot consolidation and repo skeleton."
     }
   ]
 }
